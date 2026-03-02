@@ -1,0 +1,605 @@
+{
+  "packages": [
+    {
+      "package_id": "PKG-001",
+      "weight": 37,
+      "priority": 124,
+      "ratio": 3.35
+    },
+    {
+      "package_id": "PKG-002",
+      "weight": 9,
+      "priority": 40,
+      "ratio": 4.44
+    },
+    {
+      "package_id": "PKG-003",
+      "weight": 22,
+      "priority": 196,
+      "ratio": 8.91
+    },
+    {
+      "package_id": "PKG-004",
+      "weight": 45,
+      "priority": 154,
+      "ratio": 3.42
+    },
+    {
+      "package_id": "PKG-005",
+      "weight": 47,
+      "priority": 103,
+      "ratio": 2.19
+    },
+    {
+      "package_id": "PKG-006",
+      "weight": 41,
+      "priority": 198,
+      "ratio": 4.83
+    },
+    {
+      "package_id": "PKG-007",
+      "weight": 8,
+      "priority": 58,
+      "ratio": 7.25
+    },
+    {
+      "package_id": "PKG-008",
+      "weight": 47,
+      "priority": 176,
+      "ratio": 3.74
+    },
+    {
+      "package_id": "PKG-009",
+      "weight": 6,
+      "priority": 54,
+      "ratio": 9.0
+    },
+    {
+      "package_id": "PKG-010",
+      "weight": 41,
+      "priority": 13,
+      "ratio": 0.32
+    },
+    {
+      "package_id": "PKG-011",
+      "weight": 32,
+      "priority": 61,
+      "ratio": 1.91
+    },
+    {
+      "package_id": "PKG-012",
+      "weight": 30,
+      "priority": 150,
+      "ratio": 5.0
+    },
+    {
+      "package_id": "PKG-013",
+      "weight": 48,
+      "priority": 158,
+      "ratio": 3.29
+    },
+    {
+      "package_id": "PKG-014",
+      "weight": 15,
+      "priority": 42,
+      "ratio": 2.8
+    },
+    {
+      "package_id": "PKG-015",
+      "weight": 24,
+      "priority": 129,
+      "ratio": 5.38
+    },
+    {
+      "package_id": "PKG-016",
+      "weight": 16,
+      "priority": 66,
+      "ratio": 4.12
+    },
+    {
+      "package_id": "PKG-017",
+      "weight": 24,
+      "priority": 92,
+      "ratio": 3.83
+    },
+    {
+      "package_id": "PKG-018",
+      "weight": 35,
+      "priority": 41,
+      "ratio": 1.17
+    },
+    {
+      "package_id": "PKG-019",
+      "weight": 34,
+      "priority": 186,
+      "ratio": 5.47
+    },
+    {
+      "package_id": "PKG-020",
+      "weight": 16,
+      "priority": 169,
+      "ratio": 10.56
+    },
+    {
+      "package_id": "PKG-021",
+      "weight": 6,
+      "priority": 15,
+      "ratio": 2.5
+    },
+    {
+      "package_id": "PKG-022",
+      "weight": 7,
+      "priority": 47,
+      "ratio": 6.71
+    },
+    {
+      "package_id": "PKG-023",
+      "weight": 49,
+      "priority": 53,
+      "ratio": 1.08
+    },
+    {
+      "package_id": "PKG-024",
+      "weight": 31,
+      "priority": 131,
+      "ratio": 4.23
+    },
+    {
+      "package_id": "PKG-025",
+      "weight": 20,
+      "priority": 82,
+      "ratio": 4.1
+    },
+    {
+      "package_id": "PKG-026",
+      "weight": 22,
+      "priority": 98,
+      "ratio": 4.45
+    },
+    {
+      "package_id": "PKG-027",
+      "weight": 31,
+      "priority": 45,
+      "ratio": 1.45
+    },
+    {
+      "package_id": "PKG-028",
+      "weight": 31,
+      "priority": 119,
+      "ratio": 3.84
+    },
+    {
+      "package_id": "PKG-029",
+      "weight": 12,
+      "priority": 32,
+      "ratio": 2.67
+    },
+    {
+      "package_id": "PKG-030",
+      "weight": 44,
+      "priority": 25,
+      "ratio": 0.57
+    },
+    {
+      "package_id": "PKG-031",
+      "weight": 16,
+      "priority": 167,
+      "ratio": 10.44
+    },
+    {
+      "package_id": "PKG-032",
+      "weight": 46,
+      "priority": 84,
+      "ratio": 1.83
+    },
+    {
+      "package_id": "PKG-033",
+      "weight": 11,
+      "priority": 88,
+      "ratio": 8.0
+    },
+    {
+      "package_id": "PKG-034",
+      "weight": 19,
+      "priority": 107,
+      "ratio": 5.63
+    },
+    {
+      "package_id": "PKG-035",
+      "weight": 15,
+      "priority": 185,
+      "ratio": 12.33
+    },
+    {
+      "package_id": "PKG-036",
+      "weight": 14,
+      "priority": 93,
+      "ratio": 6.64
+    },
+    {
+      "package_id": "PKG-037",
+      "weight": 16,
+      "priority": 175,
+      "ratio": 10.94
+    },
+    {
+      "package_id": "PKG-038",
+      "weight": 6,
+      "priority": 117,
+      "ratio": 19.5
+    },
+    {
+      "package_id": "PKG-039",
+      "weight": 49,
+      "priority": 89,
+      "ratio": 1.82
+    },
+    {
+      "package_id": "PKG-040",
+      "weight": 21,
+      "priority": 115,
+      "ratio": 5.48
+    },
+    {
+      "package_id": "PKG-041",
+      "weight": 11,
+      "priority": 128,
+      "ratio": 11.64
+    },
+    {
+      "package_id": "PKG-042",
+      "weight": 8,
+      "priority": 117,
+      "ratio": 14.62
+    },
+    {
+      "package_id": "PKG-043",
+      "weight": 42,
+      "priority": 168,
+      "ratio": 4.0
+    },
+    {
+      "package_id": "PKG-044",
+      "weight": 43,
+      "priority": 26,
+      "ratio": 0.6
+    },
+    {
+      "package_id": "PKG-045",
+      "weight": 27,
+      "priority": 151,
+      "ratio": 5.59
+    },
+    {
+      "package_id": "PKG-046",
+      "weight": 26,
+      "priority": 170,
+      "ratio": 6.54
+    },
+    {
+      "package_id": "PKG-047",
+      "weight": 49,
+      "priority": 192,
+      "ratio": 3.92
+    },
+    {
+      "package_id": "PKG-048",
+      "weight": 46,
+      "priority": 139,
+      "ratio": 3.02
+    },
+    {
+      "package_id": "PKG-049",
+      "weight": 13,
+      "priority": 29,
+      "ratio": 2.23
+    },
+    {
+      "package_id": "PKG-050",
+      "weight": 9,
+      "priority": 58,
+      "ratio": 6.44
+    },
+    {
+      "package_id": "PKG-051",
+      "weight": 6,
+      "priority": 144,
+      "ratio": 24.0
+    },
+    {
+      "package_id": "PKG-052",
+      "weight": 30,
+      "priority": 47,
+      "ratio": 1.57
+    },
+    {
+      "package_id": "PKG-053",
+      "weight": 40,
+      "priority": 99,
+      "ratio": 2.48
+    },
+    {
+      "package_id": "PKG-054",
+      "weight": 40,
+      "priority": 14,
+      "ratio": 0.35
+    },
+    {
+      "package_id": "PKG-055",
+      "weight": 6,
+      "priority": 186,
+      "ratio": 31.0
+    },
+    {
+      "package_id": "PKG-056",
+      "weight": 23,
+      "priority": 181,
+      "ratio": 7.87
+    },
+    {
+      "package_id": "PKG-057",
+      "weight": 50,
+      "priority": 117,
+      "ratio": 2.34
+    },
+    {
+      "package_id": "PKG-058",
+      "weight": 45,
+      "priority": 85,
+      "ratio": 1.89
+    },
+    {
+      "package_id": "PKG-059",
+      "weight": 32,
+      "priority": 20,
+      "ratio": 0.62
+    },
+    {
+      "package_id": "PKG-060",
+      "weight": 28,
+      "priority": 186,
+      "ratio": 6.64
+    },
+    {
+      "package_id": "PKG-061",
+      "weight": 36,
+      "priority": 22,
+      "ratio": 0.61
+    },
+    {
+      "package_id": "PKG-062",
+      "weight": 12,
+      "priority": 143,
+      "ratio": 11.92
+    },
+    {
+      "package_id": "PKG-063",
+      "weight": 22,
+      "priority": 182,
+      "ratio": 8.27
+    },
+    {
+      "package_id": "PKG-064",
+      "weight": 8,
+      "priority": 119,
+      "ratio": 14.88
+    },
+    {
+      "package_id": "PKG-065",
+      "weight": 46,
+      "priority": 81,
+      "ratio": 1.76
+    },
+    {
+      "package_id": "PKG-066",
+      "weight": 45,
+      "priority": 165,
+      "ratio": 3.67
+    },
+    {
+      "package_id": "PKG-067",
+      "weight": 25,
+      "priority": 60,
+      "ratio": 2.4
+    },
+    {
+      "package_id": "PKG-068",
+      "weight": 29,
+      "priority": 151,
+      "ratio": 5.21
+    },
+    {
+      "package_id": "PKG-069",
+      "weight": 27,
+      "priority": 58,
+      "ratio": 2.15
+    },
+    {
+      "package_id": "PKG-070",
+      "weight": 5,
+      "priority": 119,
+      "ratio": 23.8
+    },
+    {
+      "package_id": "PKG-071",
+      "weight": 46,
+      "priority": 162,
+      "ratio": 3.52
+    },
+    {
+      "package_id": "PKG-072",
+      "weight": 9,
+      "priority": 140,
+      "ratio": 15.56
+    },
+    {
+      "package_id": "PKG-073",
+      "weight": 36,
+      "priority": 162,
+      "ratio": 4.5
+    },
+    {
+      "package_id": "PKG-074",
+      "weight": 33,
+      "priority": 95,
+      "ratio": 2.88
+    },
+    {
+      "package_id": "PKG-075",
+      "weight": 17,
+      "priority": 58,
+      "ratio": 3.41
+    },
+    {
+      "package_id": "PKG-076",
+      "weight": 15,
+      "priority": 170,
+      "ratio": 11.33
+    },
+    {
+      "package_id": "PKG-077",
+      "weight": 45,
+      "priority": 12,
+      "ratio": 0.27
+    },
+    {
+      "package_id": "PKG-078",
+      "weight": 17,
+      "priority": 143,
+      "ratio": 8.41
+    },
+    {
+      "package_id": "PKG-079",
+      "weight": 39,
+      "priority": 175,
+      "ratio": 4.49
+    },
+    {
+      "package_id": "PKG-080",
+      "weight": 19,
+      "priority": 19,
+      "ratio": 1.0
+    },
+    {
+      "package_id": "PKG-081",
+      "weight": 43,
+      "priority": 66,
+      "ratio": 1.53
+    },
+    {
+      "package_id": "PKG-082",
+      "weight": 18,
+      "priority": 46,
+      "ratio": 2.56
+    },
+    {
+      "package_id": "PKG-083",
+      "weight": 47,
+      "priority": 162,
+      "ratio": 3.45
+    },
+    {
+      "package_id": "PKG-084",
+      "weight": 45,
+      "priority": 58,
+      "ratio": 1.29
+    },
+    {
+      "package_id": "PKG-085",
+      "weight": 22,
+      "priority": 118,
+      "ratio": 5.36
+    },
+    {
+      "package_id": "PKG-086",
+      "weight": 48,
+      "priority": 193,
+      "ratio": 4.02
+    },
+    {
+      "package_id": "PKG-087",
+      "weight": 48,
+      "priority": 83,
+      "ratio": 1.73
+    },
+    {
+      "package_id": "PKG-088",
+      "weight": 16,
+      "priority": 39,
+      "ratio": 2.44
+    },
+    {
+      "package_id": "PKG-089",
+      "weight": 7,
+      "priority": 190,
+      "ratio": 27.14
+    },
+    {
+      "package_id": "PKG-090",
+      "weight": 10,
+      "priority": 143,
+      "ratio": 14.3
+    },
+    {
+      "package_id": "PKG-091",
+      "weight": 34,
+      "priority": 39,
+      "ratio": 1.15
+    },
+    {
+      "package_id": "PKG-092",
+      "weight": 26,
+      "priority": 156,
+      "ratio": 6.0
+    },
+    {
+      "package_id": "PKG-093",
+      "weight": 26,
+      "priority": 126,
+      "ratio": 4.85
+    },
+    {
+      "package_id": "PKG-094",
+      "weight": 13,
+      "priority": 186,
+      "ratio": 14.31
+    },
+    {
+      "package_id": "PKG-095",
+      "weight": 40,
+      "priority": 127,
+      "ratio": 3.17
+    },
+    {
+      "package_id": "PKG-096",
+      "weight": 13,
+      "priority": 197,
+      "ratio": 15.15
+    },
+    {
+      "package_id": "PKG-097",
+      "weight": 17,
+      "priority": 183,
+      "ratio": 10.76
+    },
+    {
+      "package_id": "PKG-098",
+      "weight": 24,
+      "priority": 102,
+      "ratio": 4.25
+    },
+    {
+      "package_id": "PKG-099",
+      "weight": 9,
+      "priority": 149,
+      "ratio": 16.56
+    },
+    {
+      "package_id": "PKG-100",
+      "weight": 38,
+      "priority": 127,
+      "ratio": 3.34
+    }
+  ],
+  "truck_capacity": 500
+}
