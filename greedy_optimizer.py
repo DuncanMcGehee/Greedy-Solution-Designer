@@ -12,6 +12,23 @@ import time
 # ============================================================================
 
 def maximize_deliveries(time_windows):
+    if not time_windows:
+        return []
+    
+    # Sort by end time (earliest finish first)
+    sorted_deliveries = sorted(time_windows, key=lambda x: x['end'])
+    
+    selected = []
+    last_end_time = 0
+    
+    for delivery in sorted_deliveries:
+        # If delivery can start after the last one ended, select it
+        if delivery['start'] >= last_end_time:
+            selected.append(delivery['delivery_id'])
+            last_end_time = delivery['end']
+    
+    return selected
+    
     """
     Schedule the maximum number of deliveries given time window constraints.
     
@@ -37,7 +54,6 @@ def maximize_deliveries(time_windows):
     # Hint: What greedy choice gives you the most room for future deliveries?
     # Hint: Think about sorting by a specific attribute
     
-    pass  # Delete this and write your code
 
 
 # ============================================================================
@@ -76,7 +92,47 @@ def optimize_truck_load(packages, weight_limit):
     # Hint: What ratio determines which packages are most valuable per pound?
     # Hint: You can take fractions - if you have 5 lbs capacity left and a 10 lb package, take 0.5 of it
     
-    pass  # Delete this and write your code
+    if not packages:
+        return {
+            'total_priority': 0,
+            'total_weight': 0,
+            'packages': []
+        }
+    
+    # Sort packages by priority-to-weight ratio (descending)
+    sorted_packages = sorted(packages, key=lambda x: x['priority']/x['weight'] if x['weight'] > 0 else 0, reverse=True)
+    
+    total_priority = 0
+    total_weight = 0
+    assignments = []
+    
+    for pkg in sorted_packages:
+        if total_weight + pkg['weight'] <= weight_limit:
+            # Take the full package
+            total_weight += pkg['weight']
+            total_priority += pkg['priority']
+            assignments.append({
+                'package_id': pkg['package_id'],
+                'fraction': 1.0
+            })
+        else:
+            # Take a fraction of the package
+            remaining_capacity = weight_limit - total_weight
+            if remaining_capacity > 0:
+                fraction = remaining_capacity / pkg['weight']
+                total_weight += remaining_capacity
+                total_priority += pkg['priority'] * fraction
+                assignments.append({
+                    'package_id': pkg['package_id'],
+                    'fraction': fraction
+                })
+            break
+    
+    return {
+        'total_priority': total_priority,
+        'total_weight': total_weight,
+        'packages': assignments
+    }
 
 
 # ============================================================================
@@ -112,7 +168,38 @@ def minimize_drivers(deliveries):
     # Hint: How do you know if a delivery overlaps with another?
     # Hint: Can you assign a delivery to an existing driver, or do you need a new one?
     
-    pass  # Delete this and write your code
+    if not deliveries:
+        return {
+            'num_drivers': 0,
+            'assignments': []
+        }
+    
+    # Sort deliveries by end time (earliest finish first)
+    sorted_deliveries = sorted(deliveries, key=lambda x: x['end'])
+    
+    assignments = []
+    num_drivers = 0
+    
+    for delivery in sorted_deliveries:
+        assigned = False
+        for i, driver_assignments in enumerate(assignments):
+            # Check if this delivery overlaps with any existing delivery in this driver's schedule
+            if not any(
+                d['start'] < delivery['end'] and d['end'] > delivery['start']
+                for d in driver_assignments
+            ):
+                driver_assignments.append(delivery)
+                assigned = True
+                break
+        
+        if not assigned:
+            assignments.append([delivery])
+            num_drivers += 1
+    
+    return {
+        'num_drivers': num_drivers,
+        'assignments': assignments
+    }
 
 
 # ============================================================================
@@ -297,9 +384,9 @@ if __name__ == "__main__":
     
     # Uncomment these as you complete each part:
     
-    # test_package_prioritization()
-    # test_truck_loading()
-    # test_driver_assignment()
-    # benchmark_scenarios()
+    test_package_prioritization()
+    test_truck_loading()
+    test_driver_assignment()
+    benchmark_scenarios()
     
     print("\n⚠ Uncomment the test functions in the main block to run tests!")
